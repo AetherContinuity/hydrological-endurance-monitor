@@ -1,13 +1,13 @@
 {
   "source": "SYKE-WSFS",
-  "fetched": "2026-11-29",
+  "fetched": "2026-11-30",
   "forecasts": [],
-  "forecast_central_m": 97.85,
+  "forecast_central_m": 97.86,
   "f14": {
-    "peak_date_mean": "13.12.2026",
-    "peak_wl_mean": 97.85,
-    "peak_p5": 97.81,
-    "peak_p95": 97.93,
+    "peak_date_mean": "14.12.2026",
+    "peak_wl_mean": 97.86,
+    "peak_p5": 97.83,
+    "peak_p95": 97.9,
     "ref_years": "1910-2025",
     "ref_mean_max": 98.01,
     "ref_min_max": 97.36,
@@ -15,48 +15,48 @@
     "mhw_date": "10.06.1988",
     "forecasts": [
       {
-        "label": "Vedenkorkeuden vaihteluvälit Kahden viikon kuluttua, eli 13.12.",
-        "date": "13.12.",
-        "mean": 97.85,
-        "p25": 97.83,
-        "p75": 97.87,
-        "p95": 97.93,
-        "p5": 97.81
-      },
-      {
-        "label": "Kuukauden kuluttua, eli 29.12.",
-        "date": "29.12.",
-        "mean": 97.91,
-        "p25": 97.89,
-        "p75": 97.94,
-        "p95": 98.0,
+        "label": "Vedenkorkeuden vaihteluvälit Kahden viikon kuluttua, eli 14.12.",
+        "date": "14.12.",
+        "mean": 97.86,
+        "p25": 97.84,
+        "p75": 97.88,
+        "p95": 97.9,
         "p5": 97.83
       },
       {
-        "label": "Kahden kuukauden kuluttua, eli 29.01.",
-        "date": "29.01.",
+        "label": "Kuukauden kuluttua, eli 30.12.",
+        "date": "30.12.",
         "mean": 97.92,
-        "p25": 97.86,
+        "p25": 97.9,
         "p75": 97.95,
-        "p95": 98.05,
-        "p5": 97.81
+        "p95": 98.01,
+        "p5": 97.86
       },
       {
-        "label": "Kolmen kuukauden kuluttua, eli 01.03.",
-        "date": "01.03.",
-        "mean": 97.84,
-        "p25": 97.78,
+        "label": "Kahden kuukauden kuluttua, eli 30.01.",
+        "date": "30.01.",
+        "mean": 97.93,
+        "p25": 97.88,
+        "p75": 97.98,
+        "p95": 98.04,
+        "p5": 97.83
+      },
+      {
+        "label": "Kolmen kuukauden kuluttua, eli 02.03.",
+        "date": "02.03.",
+        "mean": 97.86,
+        "p25": 97.8,
         "p75": 97.93,
-        "p95": 98.06,
+        "p95": 98.05,
         "p5": 97.72
       }
     ]
   },
   "f90": {
-    "peak_date_mean": "14.1.2027",
-    "peak_wl_mean": 97.95,
-    "peak_p5": 97.83,
-    "peak_p95": 98.08,
+    "peak_date_mean": "9.1.2027",
+    "peak_wl_mean": 97.96,
+    "peak_p5": 97.87,
+    "peak_p95": 98.12,
     "ref_years": "1910-2025",
     "ref_mean_max": 98.01,
     "ref_min_max": 97.36,
@@ -64,47 +64,47 @@
     "mhw_date": "10.06.1988",
     "forecasts": [
       {
-        "label": "Vedenkorkeuden vaihteluvälit Kahden viikon kuluttua, eli 13.12.",
-        "date": "13.12.",
-        "mean": 97.85,
-        "p25": 97.83,
-        "p75": 97.87,
-        "p95": 97.93,
-        "p5": 97.81
-      },
-      {
-        "label": "Kuukauden kuluttua, eli 29.12.",
-        "date": "29.12.",
-        "mean": 97.91,
-        "p25": 97.89,
-        "p75": 97.94,
-        "p95": 98.0,
+        "label": "Vedenkorkeuden vaihteluvälit Kahden viikon kuluttua, eli 14.12.",
+        "date": "14.12.",
+        "mean": 97.86,
+        "p25": 97.84,
+        "p75": 97.88,
+        "p95": 97.9,
         "p5": 97.83
       },
       {
-        "label": "Kahden kuukauden kuluttua, eli 29.01.",
-        "date": "29.01.",
+        "label": "Kuukauden kuluttua, eli 30.12.",
+        "date": "30.12.",
         "mean": 97.92,
-        "p25": 97.86,
+        "p25": 97.9,
         "p75": 97.95,
-        "p95": 98.05,
-        "p5": 97.81
+        "p95": 98.01,
+        "p5": 97.86
       },
       {
-        "label": "Kolmen kuukauden kuluttua, eli 01.03.",
-        "date": "01.03.",
-        "mean": 97.84,
-        "p25": 97.78,
+        "label": "Kahden kuukauden kuluttua, eli 30.01.",
+        "date": "30.01.",
+        "mean": 97.93,
+        "p25": 97.88,
+        "p75": 97.98,
+        "p95": 98.04,
+        "p5": 97.83
+      },
+      {
+        "label": "Kolmen kuukauden kuluttua, eli 02.03.",
+        "date": "02.03.",
+        "mean": 97.86,
+        "p25": 97.8,
         "p75": 97.93,
-        "p95": 98.06,
+        "p95": 98.05,
         "p5": 97.72
       }
     ]
   },
   "f365": {
-    "peak_date_mean": "18.5.2027",
+    "peak_date_mean": "11.5.2027",
     "peak_wl_mean": 98.08,
-    "peak_p5": 97.87,
+    "peak_p5": 97.9,
     "peak_p95": 98.35,
     "ref_years": "1910-2025",
     "ref_mean_max": 98.01,
@@ -113,44 +113,44 @@
     "mhw_date": "10.06.1988",
     "forecasts": [
       {
-        "label": "Vedenkorkeuden vaihteluvälit Kahden viikon kuluttua, eli 13.12.",
-        "date": "13.12.",
-        "mean": 97.85,
-        "p25": 97.83,
-        "p75": 97.87,
-        "p95": 97.93,
-        "p5": 97.81
-      },
-      {
-        "label": "Kuukauden kuluttua, eli 29.12.",
-        "date": "29.12.",
-        "mean": 97.91,
-        "p25": 97.89,
-        "p75": 97.94,
-        "p95": 98.0,
+        "label": "Vedenkorkeuden vaihteluvälit Kahden viikon kuluttua, eli 14.12.",
+        "date": "14.12.",
+        "mean": 97.86,
+        "p25": 97.84,
+        "p75": 97.88,
+        "p95": 97.9,
         "p5": 97.83
       },
       {
-        "label": "Kahden kuukauden kuluttua, eli 29.01.",
-        "date": "29.01.",
+        "label": "Kuukauden kuluttua, eli 30.12.",
+        "date": "30.12.",
         "mean": 97.92,
-        "p25": 97.86,
+        "p25": 97.9,
         "p75": 97.95,
-        "p95": 98.05,
-        "p5": 97.81
+        "p95": 98.01,
+        "p5": 97.86
       },
       {
-        "label": "Kolmen kuukauden kuluttua, eli 01.03.",
-        "date": "01.03.",
-        "mean": 97.84,
-        "p25": 97.78,
+        "label": "Kahden kuukauden kuluttua, eli 30.01.",
+        "date": "30.01.",
+        "mean": 97.93,
+        "p25": 97.88,
+        "p75": 97.98,
+        "p95": 98.04,
+        "p5": 97.83
+      },
+      {
+        "label": "Kolmen kuukauden kuluttua, eli 02.03.",
+        "date": "02.03.",
+        "mean": 97.86,
+        "p25": 97.8,
         "p75": 97.93,
-        "p95": 98.06,
+        "p95": 98.05,
         "p5": 97.72
       }
     ]
   },
-  "peak_date_mean": "13.12.2026",
+  "peak_date_mean": "14.12.2026",
   "ref_mean_max": 98.01,
   "ref_min_max": 97.36,
   "mhw_m": 98.46,
@@ -158,7 +158,7 @@
   "observed": {
     "zero_point_m": 96.88,
     "zero_point_verified": true,
-    "observed_m": 97.72,
+    "observed_m": 97.73,
     "observed_date": "2026-11-29",
     "observed_provisional": {
       "field": "Lippu_id",
@@ -168,13 +168,13 @@
     "spring_peak_m": 97.59,
     "spring_peak_locked": true,
     "sd_kevat": 0.467,
-    "doy_avg_m": 97.62,
+    "doy_avg_m": 97.63,
     "doy_ref_years": "1991-2020",
     "sd_nyt": 0,
-    "flow_m3s": 37.0,
+    "flow_m3s": 37.13,
     "flow_date": "2026-11-29",
-    "flow_doy_median_m3s": 27.0,
-    "flow_doy_n_years": 33,
+    "flow_doy_median_m3s": 26.5,
+    "flow_doy_n_years": 32,
     "rf_flow": 0,
     "data_errors": [],
     "doy_ref_n_years": 30
