@@ -4,7 +4,7 @@
   "river": "Muonionjoki",
   "location": "Muonio",
   "basin": "Tornionjoki 67",
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-11",
   "forecast_central_m": null,
   "f14": {
     "ref_years": "1938-2025",
@@ -14,10 +14,10 @@
     "mhw_date": "10.06.1968"
   },
   "f90": {
-    "peak_date_mean": "9.12.2026",
+    "peak_date_mean": "11.12.2026",
     "peak_wl_mean": 230.83,
     "peak_p5": 230.83,
-    "peak_p95": 230.83,
+    "peak_p95": 230.89,
     "ref_years": "1938-2025",
     "ref_mean_max": 232.57,
     "ref_min_max": 231.45,
@@ -25,10 +25,10 @@
     "mhw_date": "10.06.1968"
   },
   "f365": {
-    "peak_date_mean": "25.5.2027",
-    "peak_wl_mean": 232.23,
-    "peak_p5": 231.6,
-    "peak_p95": 232.7,
+    "peak_date_mean": "24.5.2027",
+    "peak_wl_mean": 232.21,
+    "peak_p5": 231.63,
+    "peak_p95": 232.66,
     "ref_years": "1938-2025",
     "ref_mean_max": 232.57,
     "ref_min_max": 231.45,
