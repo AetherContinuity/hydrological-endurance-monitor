@@ -1,0 +1,62 @@
+name: Kymijoki station verification
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/kymijoki-station-verification.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Verify public SYKE observations
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.parse, json, datetime, decimal, collections
+          base = 'https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/'
+          stations = {1961:1,1003:2,1966:1,1008:2,1931:1,1927:1,1941:1,1024:2,1998:1,1033:2,2055:1,2061:1,2074:1,1058:2,1063:2,1851:1}
+          def get(entity, **params):
+              url=base+entity+'?'+urllib.parse.urlencode(params)
+              with urllib.request.urlopen(urllib.request.Request(url,headers={'Accept':'application/json'}),timeout=15) as r:
+                  return json.load(r)
+          today=datetime.datetime.now(datetime.timezone.utc).date()
+          report={'retrieved_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'stations':{},'metadata':{}}
+          for entity in ('Suure','Lippu'):
+              try:
+                  report['metadata'][entity]=get(entity)
+              except Exception as e:
+                  report['metadata'][entity]={'error':repr(e)}
+          for sid, kind in stations.items():
+              entry=report['stations'][sid]={}
+              try:
+                  entry['place']=get('Paikka', **{'$filter':f'Paikka_Id eq {sid}'})
+                  places=entry['place']['value']
+                  assert len(places)==1 and places[0]['Suure_Id']==kind, 'station metadata mismatch'
+                  if kind==1:
+                      entry['datum']=get('VedenkTasoTieto', **{'$filter':f'Paikka_Id eq {sid}'})
+                  obj=get('Vedenkorkeus' if kind==1 else 'Virtaama', **{'$filter':f'Paikka_Id eq {sid}', '$orderby':'Aika desc', '$top':400})
+                  rows=obj['value']
+                  assert rows and all(x['Paikka_Id']==sid for x in rows)
+                  dates=[datetime.datetime.fromisoformat(x['Aika']).date() for x in rows]
+                  valid=[d for d,x in zip(dates,rows) if x.get('Arvo') is not None and decimal.Decimal(str(x['Arvo'])).is_finite()]
+                  assert valid
+                  end=max(valid)
+                  expected={end-datetime.timedelta(days=i) for i in range(365)}
+                  entry.update(newest=str(end), coverage=len(expected.intersection(valid)), flags=dict(collections.Counter(str(x.get('Lippu_id')) for x in rows)), duplicate_days=len(dates)-len(set(dates)), future_rows=sum(d>today for d in dates), sample=rows[0], pagination=obj.get('odata.nextLink') or obj.get('@odata.nextLink'))
+                  assert 0<=(today-end).days<=7 and entry['coverage']>=362 and not entry['duplicate_days'] and not entry['future_rows']
+                  entry['status']='coverage_pass_metadata_review_required'
+              except Exception as e:
+                  entry.update(status='failed',error=repr(e))
+          with open('kymijoki-verification.json','w',encoding='utf-8') as f:
+              json.dump(report,f,ensure_ascii=False,indent=2)
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+          assert all(x['status']!='failed' for x in report['stations'].values())
+          assert all('error' not in x for x in report['metadata'].values())
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kymijoki-verification
+          path: kymijoki-verification.json
+          retention-days: 30
