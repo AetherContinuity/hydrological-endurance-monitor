@@ -1,0 +1,471 @@
+{
+  "version": "1.0",
+  "status": "verified_station_identity_and_coverage_not_enabled",
+  "verified_at": "2026-12-18T11:29:59.615525+00:00",
+  "source": "SYKE Hydrologiarajapinta 1.2",
+  "evidence": "verification-2026-12-18-run-2.json",
+  "limitations": [
+    "Datum corrections retained as returned; conversion semantics require review.",
+    "Null quality flag is not proof of measured or validated value.",
+    "Coverage is numeric availability, not quality acceptance."
+  ],
+  "stations": [
+    {
+      "station_id": 1003,
+      "name": "Nilakka, Äyskoski",
+      "basin": "Kymijoki",
+      "territory": "kymijoki-2050",
+      "quantity_id": 2,
+      "unit": "m3/s",
+      "datum_corrections": null,
+      "coverage_days": 365,
+      "newest": "2026-12-17",
+      "quality_flags_sample": {
+        "108": 5,
+        "None": 395
+      },
+      "source_url": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/Virtaama?$filter=Paikka_Id%20eq%201003",
+      "enabled": false
+    },
+    {
+      "station_id": 1008,
+      "name": "Konnevesi - luusua",
+      "basin": "Kymijoki",
+      "territory": "kymijoki-2050",
+      "quantity_id": 2,
+      "unit": "m3/s",
+      "datum_corrections": null,
+      "coverage_days": 365,
+      "newest": "2026-12-17",
+      "quality_flags_sample": {
+        "108": 1,
+        "None": 399
+      },
+      "source_url": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/Virtaama?$filter=Paikka_Id%20eq%201008",
+      "enabled": false
+    },
+    {
+      "station_id": 1024,
+      "name": "Patalankoski",
+      "basin": "Kymijoki",
+      "territory": "kymijoki-2050",
+      "quantity_id": 2,
+      "unit": "m3/s",
+      "datum_corrections": null,
+      "coverage_days": 362,
+      "newest": "2026-12-13",
+      "quality_flags_sample": {
+        "None": 400
+      },
+      "source_url": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/Virtaama?$filter=Paikka_Id%20eq%201024",
+      "enabled": false
+    },
+    {
+      "station_id": 1033,
+      "name": "Päijänne, Kalkkinen",
+      "basin": "Kymijoki",
+      "territory": "kymijoki-2050",
+      "quantity_id": 2,
+      "unit": "m3/s",
+      "datum_corrections": null,
+      "coverage_days": 365,
+      "newest": "2026-12-18",
+      "quality_flags_sample": {
+        "108": 2,
+        "None": 398
+      },
+      "source_url": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/Virtaama?$filter=Paikka_Id%20eq%201033",
+      "enabled": false
+    },
+    {
+      "station_id": 1058,
+      "name": "Anjala",
+      "basin": "Kymijoki",
+      "territory": "kymijoki-2050",
+      "quantity_id": 2,
+      "unit": "m3/s",
+      "datum_corrections": null,
+      "coverage_days": 365,
+      "newest": "2026-12-17",
+      "quality_flags_sample": {
+        "108": 1,
+        "None": 399
+      },
+      "source_url": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/Virtaama?$filter=Paikka_Id%20eq%201058",
+      "enabled": false
+    },
+    {
+      "station_id": 1063,
+      "name": "Kymijoki, kokonaisvirtaama",
+      "basin": "Kymijoki",
+      "territory": "kymijoki-2050",
+      "quantity_id": 2,
+      "unit": "m3/s",
+      "datum_corrections": null,
+      "coverage_days": 364,
+      "newest": "2026-12-16",
+      "quality_flags_sample": {
+        "None": 400
+      },
+      "source_url": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/Virtaama?$filter=Paikka_Id%20eq%201063",
+      "enabled": false
+    },
+    {
+      "station_id": 1851,
+      "name": "Kallavesi, Itkonniemi",
+      "basin": "Vuoksi",
+      "territory": "satama-kuopio",
+      "quantity_id": 1,
+      "unit": "cm",
+      "datum_corrections": [
+        {
+          "Paikka_Id": 1851,
+          "Korkeustaso_Id": 5,
+          "TasoKoordinaatisto": "N2000",
+          "Tasokorjaus": 8087
+        },
+        {
+          "Paikka_Id": 1851,
+          "Korkeustaso_Id": 1,
+          "TasoKoordinaatisto": "N60",
+          "Tasokorjaus": 8059
+        },
+        {
+          "Paikka_Id": 1851,
+          "Korkeustaso_Id": 3,
+          "TasoKoordinaatisto": "NN",
+          "Tasokorjaus": 8037
+        }
+      ],
+      "coverage_days": 365,
+      "newest": "2026-12-17",
+      "quality_flags_sample": {
+        "108": 1,
+        "None": 399
+      },
+      "source_url": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/Vedenkorkeus?$filter=Paikka_Id%20eq%201851",
+      "enabled": false
+    },
+    {
+      "station_id": 1927,
+      "name": "Kivijärvi, Huhmarlahti",
+      "basin": "Kymijoki",
+      "territory": "kymijoki-2050",
+      "quantity_id": 1,
+      "unit": "cm",
+      "datum_corrections": [
+        {
+          "Paikka_Id": 1927,
+          "Korkeustaso_Id": 5,
+          "TasoKoordinaatisto": "N2000",
+          "Tasokorjaus": 62
+        },
+        {
+          "Paikka_Id": 1927,
+          "Korkeustaso_Id": 1,
+          "TasoKoordinaatisto": "N60",
+          "Tasokorjaus": 29
+        },
+        {
+          "Paikka_Id": 1927,
+          "Korkeustaso_Id": 3,
+          "TasoKoordinaatisto": "NN",
+          "Tasokorjaus": 0
+        }
+      ],
+      "coverage_days": 365,
+      "newest": "2026-12-17",
+      "quality_flags_sample": {
+        "108": 1,
+        "None": 399
+      },
+      "source_url": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/Vedenkorkeus?$filter=Paikka_Id%20eq%201927",
+      "enabled": false
+    },
+    {
+      "station_id": 1931,
+      "name": "Keitele, Viitasaari",
+      "basin": "Kymijoki",
+      "territory": "kymijoki-2050",
+      "quantity_id": 1,
+      "unit": "cm",
+      "datum_corrections": [
+        {
+          "Paikka_Id": 1931,
+          "Korkeustaso_Id": 5,
+          "TasoKoordinaatisto": "N2000",
+          "Tasokorjaus": 9857
+        },
+        {
+          "Paikka_Id": 1931,
+          "Korkeustaso_Id": 1,
+          "TasoKoordinaatisto": "N60",
+          "Tasokorjaus": 9826
+        },
+        {
+          "Paikka_Id": 1931,
+          "Korkeustaso_Id": 3,
+          "TasoKoordinaatisto": "NN",
+          "Tasokorjaus": 9799
+        }
+      ],
+      "coverage_days": 365,
+      "newest": "2026-12-17",
+      "quality_flags_sample": {
+        "108": 1,
+        "None": 399
+      },
+      "source_url": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/Vedenkorkeus?$filter=Paikka_Id%20eq%201931",
+      "enabled": false
+    },
+    {
+      "station_id": 1941,
+      "name": "Saarijärvi",
+      "basin": "Kymijoki",
+      "territory": "kymijoki-2050",
+      "quantity_id": 1,
+      "unit": "cm",
+      "datum_corrections": [
+        {
+          "Paikka_Id": 1941,
+          "Korkeustaso_Id": 5,
+          "TasoKoordinaatisto": "N2000",
+          "Tasokorjaus": 58
+        },
+        {
+          "Paikka_Id": 1941,
+          "Korkeustaso_Id": 1,
+          "TasoKoordinaatisto": "N60",
+          "Tasokorjaus": 27
+        },
+        {
+          "Paikka_Id": 1941,
+          "Korkeustaso_Id": 3,
+          "TasoKoordinaatisto": "NN",
+          "Tasokorjaus": 0
+        }
+      ],
+      "coverage_days": 365,
+      "newest": "2026-12-17",
+      "quality_flags_sample": {
+        "108": 1,
+        "None": 399
+      },
+      "source_url": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/Vedenkorkeus?$filter=Paikka_Id%20eq%201941",
+      "enabled": false
+    },
+    {
+      "station_id": 1961,
+      "name": "Pielavesi, Säviä",
+      "basin": "Kymijoki",
+      "territory": "kymijoki-2050",
+      "quantity_id": 1,
+      "unit": "cm",
+      "datum_corrections": [
+        {
+          "Paikka_Id": 1961,
+          "Korkeustaso_Id": 5,
+          "TasoKoordinaatisto": "N2000",
+          "Tasokorjaus": 10008
+        },
+        {
+          "Paikka_Id": 1961,
+          "Korkeustaso_Id": 1,
+          "TasoKoordinaatisto": "N60",
+          "Tasokorjaus": 9977
+        }
+      ],
+      "coverage_days": 365,
+      "newest": "2026-12-17",
+      "quality_flags_sample": {
+        "108": 5,
+        "None": 395
+      },
+      "source_url": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/Vedenkorkeus?$filter=Paikka_Id%20eq%201961",
+      "enabled": false
+    },
+    {
+      "station_id": 1966,
+      "name": "Iisvesi",
+      "basin": "Kymijoki",
+      "territory": "kymijoki-2050",
+      "quantity_id": 1,
+      "unit": "cm",
+      "datum_corrections": [
+        {
+          "Paikka_Id": 1966,
+          "Korkeustaso_Id": 5,
+          "TasoKoordinaatisto": "N2000",
+          "Tasokorjaus": 9740
+        },
+        {
+          "Paikka_Id": 1966,
+          "Korkeustaso_Id": 1,
+          "TasoKoordinaatisto": "N60",
+          "Tasokorjaus": 9710
+        },
+        {
+          "Paikka_Id": 1966,
+          "Korkeustaso_Id": 3,
+          "TasoKoordinaatisto": "NN",
+          "Tasokorjaus": 9688
+        }
+      ],
+      "coverage_days": 365,
+      "newest": "2026-12-18",
+      "quality_flags_sample": {
+        "108": 1,
+        "None": 399
+      },
+      "source_url": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/Vedenkorkeus?$filter=Paikka_Id%20eq%201966",
+      "enabled": false
+    },
+    {
+      "station_id": 1998,
+      "name": "Päijänne, pohj.",
+      "basin": "Kymijoki",
+      "territory": "kymijoki-2050",
+      "quantity_id": 1,
+      "unit": "cm",
+      "datum_corrections": [
+        {
+          "Paikka_Id": 1998,
+          "Korkeustaso_Id": 5,
+          "TasoKoordinaatisto": "N2000",
+          "Tasokorjaus": 7677
+        },
+        {
+          "Paikka_Id": 1998,
+          "Korkeustaso_Id": 1,
+          "TasoKoordinaatisto": "N60",
+          "Tasokorjaus": 7646
+        },
+        {
+          "Paikka_Id": 1998,
+          "Korkeustaso_Id": 3,
+          "TasoKoordinaatisto": "NN",
+          "Tasokorjaus": 7622
+        }
+      ],
+      "coverage_days": 365,
+      "newest": "2026-12-17",
+      "quality_flags_sample": {
+        "108": 1,
+        "None": 399
+      },
+      "source_url": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/Vedenkorkeus?$filter=Paikka_Id%20eq%201998",
+      "enabled": false
+    },
+    {
+      "station_id": 2055,
+      "name": "Puulavesi, Liekune",
+      "basin": "Kymijoki",
+      "territory": "kymijoki-2050",
+      "quantity_id": 1,
+      "unit": "cm",
+      "datum_corrections": [
+        {
+          "Paikka_Id": 2055,
+          "Korkeustaso_Id": 5,
+          "TasoKoordinaatisto": "N2000",
+          "Tasokorjaus": 41
+        },
+        {
+          "Paikka_Id": 2055,
+          "Korkeustaso_Id": 1,
+          "TasoKoordinaatisto": "N60",
+          "Tasokorjaus": 15
+        },
+        {
+          "Paikka_Id": 2055,
+          "Korkeustaso_Id": 3,
+          "TasoKoordinaatisto": "NN",
+          "Tasokorjaus": 0
+        }
+      ],
+      "coverage_days": 365,
+      "newest": "2026-12-17",
+      "quality_flags_sample": {
+        "1": 1,
+        "115": 1,
+        "None": 398
+      },
+      "source_url": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/Vedenkorkeus?$filter=Paikka_Id%20eq%202055",
+      "enabled": false
+    },
+    {
+      "station_id": 2061,
+      "name": "Pyhävesi, Mäntyharju",
+      "basin": "Kymijoki",
+      "territory": "kymijoki-2050",
+      "quantity_id": 1,
+      "unit": "cm",
+      "datum_corrections": [
+        {
+          "Paikka_Id": 2061,
+          "Korkeustaso_Id": 5,
+          "TasoKoordinaatisto": "N2000",
+          "Tasokorjaus": 8074
+        },
+        {
+          "Paikka_Id": 2061,
+          "Korkeustaso_Id": 1,
+          "TasoKoordinaatisto": "N60",
+          "Tasokorjaus": 8049
+        },
+        {
+          "Paikka_Id": 2061,
+          "Korkeustaso_Id": 3,
+          "TasoKoordinaatisto": "NN",
+          "Tasokorjaus": 8035
+        }
+      ],
+      "coverage_days": 365,
+      "newest": "2026-12-18",
+      "quality_flags_sample": {
+        "108": 2,
+        "115": 11,
+        "None": 387
+      },
+      "source_url": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/Vedenkorkeus?$filter=Paikka_Id%20eq%202061",
+      "enabled": false
+    },
+    {
+      "station_id": 2074,
+      "name": "Ylä-Kivijärvi",
+      "basin": "Kymijoki",
+      "territory": "kymijoki-2050",
+      "quantity_id": 1,
+      "unit": "cm",
+      "datum_corrections": [
+        {
+          "Paikka_Id": 2074,
+          "Korkeustaso_Id": 5,
+          "TasoKoordinaatisto": "N2000",
+          "Tasokorjaus": 7443
+        },
+        {
+          "Paikka_Id": 2074,
+          "Korkeustaso_Id": 1,
+          "TasoKoordinaatisto": "N60",
+          "Tasokorjaus": 7422
+        },
+        {
+          "Paikka_Id": 2074,
+          "Korkeustaso_Id": 3,
+          "TasoKoordinaatisto": "NN",
+          "Tasokorjaus": 7416
+        }
+      ],
+      "coverage_days": 365,
+      "newest": "2026-12-17",
+      "quality_flags_sample": {
+        "108": 7,
+        "115": 85,
+        "None": 308
+      },
+      "source_url": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/Vedenkorkeus?$filter=Paikka_Id%20eq%202074",
+      "enabled": false
+    }
+  ]
+}
