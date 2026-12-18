@@ -1,0 +1,343 @@
+{
+  "version": "1.0",
+  "status": "proposed_consumer_policy_not_deployed",
+  "source": "verification-2026-12-18-run-2.json",
+  "flags": [
+    {
+      "id": 1,
+      "code": "*",
+      "description": "Interpoloitu"
+    },
+    {
+      "id": 2,
+      "code": "\"",
+      "description": "Muu vertailu"
+    },
+    {
+      "id": 3,
+      "code": "=",
+      "description": "Redukoitu"
+    },
+    {
+      "id": 4,
+      "code": "!",
+      "description": "Mahdollisesti virheellinen arvo"
+    },
+    {
+      "id": 5,
+      "code": "00",
+      "description": "Ei huomauttamista"
+    },
+    {
+      "id": 6,
+      "code": "02",
+      "description": "Kaksi havaintoa/päivä"
+    },
+    {
+      "id": 7,
+      "code": "11",
+      "description": "Pannussa jäätä tai lunta"
+    },
+    {
+      "id": 8,
+      "code": "12",
+      "description": "Ollut sadetta mutta hyväksytty"
+    },
+    {
+      "id": 9,
+      "code": "13",
+      "description": "Epäilyttävä tuulen vuoksi"
+    },
+    {
+      "id": 10,
+      "code": "15",
+      "description": "Epäillään eläinten juoneen"
+    },
+    {
+      "id": 11,
+      "code": "16",
+      "description": "Epäilyttävä muista syistä"
+    },
+    {
+      "id": 12,
+      "code": "17",
+      "description": "Astia likainen"
+    },
+    {
+      "id": 13,
+      "code": "21",
+      "description": "Lyhyt havaintokatko"
+    },
+    {
+      "id": 14,
+      "code": "22",
+      "description": "Poikkeava havaintoaika"
+    },
+    {
+      "id": 15,
+      "code": "23",
+      "description": "Sadehavaintoa korjattu"
+    },
+    {
+      "id": 16,
+      "code": "41",
+      "description": "Vesi jäässä"
+    },
+    {
+      "id": 18,
+      "code": "43",
+      "description": "Tuuli häiritsi"
+    },
+    {
+      "id": 19,
+      "code": "46",
+      "description": "Muu syy (esim. hav. jäi väliin)"
+    },
+    {
+      "id": 20,
+      "code": "71",
+      "description": "Jäässä,myös arvio"
+    },
+    {
+      "id": 21,
+      "code": "72",
+      "description": "Sade"
+    },
+    {
+      "id": 22,
+      "code": "73",
+      "description": "Tuuli (läikkynyt)"
+    },
+    {
+      "id": 23,
+      "code": "75",
+      "description": "Eläimiä juomassa"
+    },
+    {
+      "id": 24,
+      "code": "76",
+      "description": "Muu syy,havainto puuttuu"
+    },
+    {
+      "id": 25,
+      "code": "77",
+      "description": "Likainen"
+    },
+    {
+      "id": 26,
+      "code": "78",
+      "description": "Tulvinut yli"
+    },
+    {
+      "id": 27,
+      "code": "b5",
+      "description": "Jään katoaminen ulkopuolisilta selkävesiltä"
+    },
+    {
+      "id": 28,
+      "code": "b4",
+      "description": "Jään katoaminen koko näköpiiristä"
+    },
+    {
+      "id": 29,
+      "code": "x5",
+      "description": "Koko näköpiiri jäässä"
+    },
+    {
+      "id": 30,
+      "code": "x7",
+      "description": "Koko näköpiiri pysyvästi jäässä"
+    },
+    {
+      "id": 31,
+      "code": "P05",
+      "description": "5% prosenttipiste"
+    },
+    {
+      "id": 32,
+      "code": "P25",
+      "description": "25% prosenttipiste"
+    },
+    {
+      "id": 33,
+      "code": "PKA",
+      "description": "Keskiarvo"
+    },
+    {
+      "id": 34,
+      "code": "P50",
+      "description": "50% prosenttipiste"
+    },
+    {
+      "id": 35,
+      "code": "P75",
+      "description": "75% prosenttipiste"
+    },
+    {
+      "id": 36,
+      "code": "P95",
+      "description": "95% prosenttipiste"
+    },
+    {
+      "id": 37,
+      "code": "Lumen syvyys",
+      "description": "Lumen syvyys kairausreiän päältä (cm) "
+    },
+    {
+      "id": 38,
+      "code": "Veden pinta",
+      "description": "Veden korkeus jään alareunasta veden pintaan (cm)"
+    },
+    {
+      "id": 39,
+      "code": "Kohvasauva",
+      "description": "Sauvasta luetun lumen tai lumettoman jään korkeuden ja sauvan vierestä mitatun lumen syvyyden erotus (cm) "
+    },
+    {
+      "id": 40,
+      "code": "Kohva+Vesikerros",
+      "description": "Kairausreiästä mitatun kohvan paksuus (cm) + Jään välissä olevien mahdollisten vesikerrosten paksuus (cm)"
+    },
+    {
+      "id": 41,
+      "code": "Jäänpaksuus",
+      "description": "Jään kokonaispaksuus alareunasta yläreunaan (cm)"
+    },
+    {
+      "id": 42,
+      "code": "Pinta",
+      "description": "Pinta syvyys (20 cm pinnan alta)"
+    },
+    {
+      "id": 43,
+      "code": "Heikko jää",
+      "description": "Jäätä on näköpiirissä, mutta se on liian heikkoa mitattavaksi"
+    },
+    {
+      "id": 96,
+      "code": "Mittaus",
+      "description": "Lumilinjamittauksen tulos"
+    },
+    {
+      "id": 98,
+      "code": "03",
+      "description": "Sadannan kuukausiarvo (28-31 pv)"
+    },
+    {
+      "id": 99,
+      "code": "01",
+      "description": "Havainto kerran päivässä"
+    },
+    {
+      "id": 100,
+      "code": "42",
+      "description": "Sade sotki"
+    },
+    {
+      "id": 101,
+      "code": "§",
+      "description": "Vesistömallijärjestelmästä"
+    },
+    {
+      "id": 102,
+      "code": "Simuloitu minimi",
+      "description": "Vesistömallilla laskettu minimiarvo"
+    },
+    {
+      "id": 103,
+      "code": "Simuloitu maksimi",
+      "description": "Vesistömallilla laskettu maksimiarvo"
+    },
+    {
+      "id": 104,
+      "code": "Simuloitu 5%",
+      "description": "Vesistömallilla laskettu 5 %"
+    },
+    {
+      "id": 105,
+      "code": "Simuloitu 25%",
+      "description": " Vesistömallilla laskettu 25 %"
+    },
+    {
+      "id": 106,
+      "code": "Simuloitu 75%",
+      "description": " Vesistömallilla laskettu 75%"
+    },
+    {
+      "id": 107,
+      "code": "Simuloitu 95%",
+      "description": " Vesistömallilla laskettu 95%"
+    },
+    {
+      "id": 108,
+      "code": "?",
+      "description": "Hetkellisiä arvoja puuttuu"
+    },
+    {
+      "id": 109,
+      "code": "£",
+      "description": "Limnipaperista luettu arvo"
+    },
+    {
+      "id": 110,
+      "code": "Lumimallilaskenta",
+      "description": "Lumimallilla laskettu arvo"
+    },
+    {
+      "id": 111,
+      "code": "%",
+      "description": "Arvioitu"
+    },
+    {
+      "id": 112,
+      "code": "Kohva",
+      "description": "Kairausreiästä mitatun kohvan paksuus (cm)"
+    },
+    {
+      "id": 113,
+      "code": "Teräsjää",
+      "description": "Kairausreiästä mitatun teräsjään paksuus (cm)"
+    },
+    {
+      "id": 114,
+      "code": "Vesikerros",
+      "description": "Jään välissä olevien mahdollisten vesikerrosten paksuus (cm)"
+    },
+    {
+      "id": 115,
+      "code": "2",
+      "description": "havainto kakkoslaitteesta"
+    },
+    {
+      "id": 116,
+      "code": "3",
+      "description": "havainto kolmoslaitteesta"
+    },
+    {
+      "id": 117,
+      "code": "Lumimallilaskenta 2022",
+      "description": "Syksyllä 2022 käyttöönotetulla lumilinjamallilla laskettu arvo"
+    }
+  ],
+  "interpretation": {
+    "1": "interpolated",
+    "4": "suspect",
+    "5": "no_remark",
+    "101": "model_derived",
+    "108": "partial_observations_missing",
+    "111": "estimated",
+    "115": "secondary_instrument",
+    "116": "third_instrument",
+    "null": "unspecified"
+  },
+  "default": "unclassified_preserve_raw",
+  "rules": [
+    "Preserve original value, flag, source time and retrieval time.",
+    "Null value is missing, never zero.",
+    "Null flag is unspecified, never proof of measurement.",
+    "Do not infer measurement provenance from absence of a flag.",
+    "Exclude suspect, estimated, interpolated and model-derived values from measured-only analyses unless explicitly justified.",
+    "Retain partial and alternate instrument flags; analysis-specific eligibility must be explicit.",
+    "Do not convert water levels until datum semantics are verified."
+  ]
+}
