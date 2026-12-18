@@ -1,0 +1,1522 @@
+{
+  "retrieved_at": "2026-12-18T09:14:43.388708+00:00",
+  "stations": {
+    "1003": {
+      "place": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Paikka",
+        "value": [
+          {
+            "Paikka_Id": 1003,
+            "Suure_Id": 2,
+            "H_Kunta_Id": 844,
+            "KuntaNimi": "Tervo",
+            "Nro": "1402710",
+            "Nimi": "Nilakka, Äyskoski",
+            "KoordYkPohj": 6989871,
+            "KoordYkIta": 3483865,
+            "KoordPkPohj": 6989871,
+            "KoordPkIta": 3483865,
+            "KoordLat": "630041",
+            "KoordLong": "264053",
+            "KoordTarkkuus": 0,
+            "Karttalehti": "331307B",
+            "Omistaja_Id": 16,
+            "Tila_Id": 1,
+            "Laitteisto_Id": 7,
+            "H_Vesal_Id": 1127,
+            "VesalNimi": "Nilakan la",
+            "H_PaaVesal_Id": 14,
+            "PaaVesalNimi": "Kymijoki",
+            "KoordErTmPohj": 6986943,
+            "KoordErTmIta": 483700,
+            "Jarvi_Id": null,
+            "JarviNro": null,
+            "JarviNimi": null
+          }
+        ]
+      },
+      "newest": "2026-12-17",
+      "coverage": 365,
+      "flags": {
+        "108": 5,
+        "None": 395
+      },
+      "duplicate_days": 0,
+      "future_rows": 0,
+      "sample": {
+        "Paikka_Id": 1003,
+        "Aika": "2026-12-17T00:00:00",
+        "Arvo": "25.80",
+        "ArvoMin": null,
+        "ArvoMax": null,
+        "Lippu_id": 108,
+        "huomautus": null
+      },
+      "pagination": null,
+      "status": "coverage_pass_metadata_review_required"
+    },
+    "1008": {
+      "place": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Paikka",
+        "value": [
+          {
+            "Paikka_Id": 1008,
+            "Suure_Id": 2,
+            "H_Kunta_Id": 275,
+            "KuntaNimi": "Konnevesi",
+            "Nro": "1403900",
+            "Nimi": "Konnevesi - luusua",
+            "KoordYkPohj": 6945074,
+            "KoordYkIta": 3465276,
+            "KoordPkPohj": 6945074,
+            "KoordPkIta": 3465276,
+            "KoordLat": "623629",
+            "KoordLong": "261925",
+            "KoordTarkkuus": 1,
+            "Karttalehti": "322303D",
+            "Omistaja_Id": 16,
+            "Tila_Id": 1,
+            "Laitteisto_Id": 7,
+            "H_Vesal_Id": 1108,
+            "VesalNimi": "Konneveden la",
+            "H_PaaVesal_Id": 14,
+            "PaaVesalNimi": "Kymijoki",
+            "KoordErTmPohj": 6942164,
+            "KoordErTmIta": 465119,
+            "Jarvi_Id": 14722,
+            "JarviNro": "14.362.1.001",
+            "JarviNimi": "Kellanvirta"
+          }
+        ]
+      },
+      "newest": "2026-12-17",
+      "coverage": 365,
+      "flags": {
+        "108": 1,
+        "None": 399
+      },
+      "duplicate_days": 0,
+      "future_rows": 0,
+      "sample": {
+        "Paikka_Id": 1008,
+        "Aika": "2026-12-17T00:00:00",
+        "Arvo": "74.51",
+        "ArvoMin": null,
+        "ArvoMax": null,
+        "Lippu_id": 108,
+        "huomautus": null
+      },
+      "pagination": null,
+      "status": "coverage_pass_metadata_review_required"
+    },
+    "1024": {
+      "place": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Paikka",
+        "value": [
+          {
+            "Paikka_Id": 1024,
+            "Suure_Id": 2,
+            "H_Kunta_Id": 182,
+            "KuntaNimi": "Jämsä",
+            "Nro": "1405225",
+            "Nimi": "Patalankoski",
+            "KoordYkPohj": 6869817,
+            "KoordYkIta": 3403530,
+            "KoordPkPohj": 6869000,
+            "KoordPkIta": 2561121,
+            "KoordLat": "615520",
+            "KoordLong": "250948",
+            "KoordTarkkuus": 10,
+            "Karttalehti": "223307B",
+            "Omistaja_Id": 2,
+            "Tila_Id": 1,
+            "Laitteisto_Id": 9,
+            "H_Vesal_Id": 6224,
+            "VesalNimi": "Kankarisveden - Pirttijärven a",
+            "H_PaaVesal_Id": 14,
+            "PaaVesalNimi": "Kymijoki",
+            "KoordErTmPohj": 6866937,
+            "KoordErTmIta": 403399,
+            "Jarvi_Id": null,
+            "JarviNro": null,
+            "JarviNimi": null
+          }
+        ]
+      },
+      "newest": "2026-12-13",
+      "coverage": 362,
+      "flags": {
+        "None": 400
+      },
+      "duplicate_days": 0,
+      "future_rows": 0,
+      "sample": {
+        "Paikka_Id": 1024,
+        "Aika": "2026-12-13T00:00:00",
+        "Arvo": "30.70",
+        "ArvoMin": null,
+        "ArvoMax": null,
+        "Lippu_id": null,
+        "huomautus": null
+      },
+      "pagination": null,
+      "status": "coverage_pass_metadata_review_required"
+    },
+    "1033": {
+      "place": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Paikka",
+        "value": [
+          {
+            "Paikka_Id": 1033,
+            "Suure_Id": 2,
+            "H_Kunta_Id": 16,
+            "KuntaNimi": "Asikkala",
+            "Nro": "1406510",
+            "Nimi": "Päijänne, Kalkkinen",
+            "KoordYkPohj": 6797816,
+            "KoordYkIta": 3424776,
+            "KoordPkPohj": 6797816,
+            "KoordPkIta": 3424776,
+            "KoordLat": "611652",
+            "KoordLong": "253550",
+            "KoordTarkkuus": 1,
+            "Karttalehti": "311203B",
+            "Omistaja_Id": 16,
+            "Tila_Id": 1,
+            "Laitteisto_Id": 9,
+            "H_Vesal_Id": 795,
+            "VesalNimi": "Asikkalanselän la",
+            "H_PaaVesal_Id": 14,
+            "PaaVesalNimi": "Kymijoki",
+            "KoordErTmPohj": 6794965,
+            "KoordErTmIta": 424637,
+            "Jarvi_Id": 13336,
+            "JarviNro": "14.211.1.001",
+            "JarviNimi": "Päijänne (etel. N60+78.10)"
+          }
+        ]
+      },
+      "newest": "2026-12-18",
+      "coverage": 365,
+      "flags": {
+        "108": 2,
+        "None": 398
+      },
+      "duplicate_days": 0,
+      "future_rows": 0,
+      "sample": {
+        "Paikka_Id": 1033,
+        "Aika": "2026-12-18T00:00:00",
+        "Arvo": "321.94",
+        "ArvoMin": null,
+        "ArvoMax": null,
+        "Lippu_id": 108,
+        "huomautus": null
+      },
+      "pagination": null,
+      "status": "coverage_pass_metadata_review_required"
+    },
+    "1058": {
+      "place": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Paikka",
+        "value": [
+          {
+            "Paikka_Id": 1058,
+            "Suure_Id": 2,
+            "H_Kunta_Id": 286,
+            "KuntaNimi": "Kouvola",
+            "Nro": "1410050",
+            "Nimi": "Anjala",
+            "KoordYkPohj": 6732030,
+            "KoordYkIta": 3490200,
+            "KoordPkPohj": 6732030,
+            "KoordPkIta": 3490200,
+            "KoordLat": "604153",
+            "KoordLong": "264914",
+            "KoordTarkkuus": 10,
+            "Karttalehti": "302412A",
+            "Omistaja_Id": 2,
+            "Tila_Id": 1,
+            "Laitteisto_Id": 9,
+            "H_Vesal_Id": 734,
+            "VesalNimi": "Anjalan vl:n a",
+            "H_PaaVesal_Id": 14,
+            "PaaVesalNimi": "Kymijoki",
+            "KoordErTmPohj": 6729206,
+            "KoordErTmIta": 490034,
+            "Jarvi_Id": 12489,
+            "JarviNro": "14.111.1.026",
+            "JarviNimi": "Koskenalus"
+          }
+        ]
+      },
+      "newest": "2026-12-17",
+      "coverage": 365,
+      "flags": {
+        "108": 1,
+        "None": 399
+      },
+      "duplicate_days": 0,
+      "future_rows": 0,
+      "sample": {
+        "Paikka_Id": 1058,
+        "Aika": "2026-12-17T00:00:00",
+        "Arvo": "419.24",
+        "ArvoMin": null,
+        "ArvoMax": null,
+        "Lippu_id": 108,
+        "huomautus": null
+      },
+      "pagination": null,
+      "status": "coverage_pass_metadata_review_required"
+    },
+    "1063": {
+      "place": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Paikka",
+        "value": [
+          {
+            "Paikka_Id": 1063,
+            "Suure_Id": 2,
+            "H_Kunta_Id": 624,
+            "KuntaNimi": "Pyhtää",
+            "Nro": "1410450",
+            "Nimi": "Kymijoki, kokonaisvirtaama",
+            "KoordYkPohj": 6709340,
+            "KoordYkIta": 3470010,
+            "KoordPkPohj": 6709340,
+            "KoordPkIta": 3470010,
+            "KoordLat": "602936",
+            "KoordLong": "262715",
+            "KoordTarkkuus": 0,
+            "Karttalehti": "302306B",
+            "Omistaja_Id": 16,
+            "Tila_Id": 1,
+            "Laitteisto_Id": 9,
+            "H_Vesal_Id": 733,
+            "VesalNimi": "Kymijoen suuhaarojen a",
+            "H_PaaVesal_Id": 14,
+            "PaaVesalNimi": "Kymijoki",
+            "KoordErTmPohj": 6706525,
+            "KoordErTmIta": 469853,
+            "Jarvi_Id": 12491,
+            "JarviNro": "14.111.2.006",
+            "JarviNimi": "Yläallas"
+          }
+        ]
+      },
+      "newest": "2026-12-16",
+      "coverage": 364,
+      "flags": {
+        "None": 400
+      },
+      "duplicate_days": 0,
+      "future_rows": 0,
+      "sample": {
+        "Paikka_Id": 1063,
+        "Aika": "2026-12-16T00:00:00",
+        "Arvo": "416.05",
+        "ArvoMin": null,
+        "ArvoMax": null,
+        "Lippu_id": null,
+        "huomautus": null
+      },
+      "pagination": null,
+      "status": "coverage_pass_metadata_review_required"
+    },
+    "1851": {
+      "place": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Paikka",
+        "value": [
+          {
+            "Paikka_Id": 1851,
+            "Suure_Id": 1,
+            "H_Kunta_Id": 297,
+            "KuntaNimi": "Kuopio",
+            "Nro": "0407920",
+            "Nimi": "Kallavesi, Itkonniemi",
+            "KoordYkPohj": 6977499,
+            "KoordYkIta": 3537377,
+            "KoordPkPohj": 6977499,
+            "KoordPkIta": 3537377,
+            "KoordLat": "625356",
+            "KoordLong": "274406",
+            "KoordTarkkuus": 10,
+            "Karttalehti": "324212D",
+            "Omistaja_Id": 16,
+            "Tila_Id": 1,
+            "Laitteisto_Id": 25,
+            "H_Vesal_Id": 231,
+            "VesalNimi": "Kallaveden a",
+            "H_PaaVesal_Id": 4,
+            "PaaVesalNimi": "Vuoksi",
+            "KoordErTmPohj": 6974576,
+            "KoordErTmIta": 537191,
+            "Jarvi_Id": 4829,
+            "JarviNro": "04.272.1.001",
+            "JarviNimi": "Kallavesi (N60 81.70)"
+          }
+        ]
+      },
+      "datum": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#VedenkTasoTieto",
+        "value": [
+          {
+            "Paikka_Id": 1851,
+            "Korkeustaso_Id": 5,
+            "TasoKoordinaatisto": "N2000",
+            "Tasokorjaus": 8087
+          },
+          {
+            "Paikka_Id": 1851,
+            "Korkeustaso_Id": 1,
+            "TasoKoordinaatisto": "N60",
+            "Tasokorjaus": 8059
+          },
+          {
+            "Paikka_Id": 1851,
+            "Korkeustaso_Id": 3,
+            "TasoKoordinaatisto": "NN",
+            "Tasokorjaus": 8037
+          }
+        ]
+      },
+      "newest": "2026-12-17",
+      "coverage": 365,
+      "flags": {
+        "108": 1,
+        "None": 399
+      },
+      "duplicate_days": 0,
+      "future_rows": 0,
+      "sample": {
+        "Paikka_Id": 1851,
+        "Aika": "2026-12-17T00:00:00",
+        "Arvo": 155,
+        "ArvoMin": null,
+        "ArvoMax": null,
+        "Lippu_id": 108
+      },
+      "pagination": null,
+      "status": "coverage_pass_metadata_review_required"
+    },
+    "1927": {
+      "place": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Paikka",
+        "value": [
+          {
+            "Paikka_Id": 1927,
+            "Suure_Id": 1,
+            "H_Kunta_Id": 216,
+            "KuntaNimi": "Kannonkoski",
+            "Nro": "1400850",
+            "Nimi": "Kivijärvi, Huhmarlahti",
+            "KoordYkPohj": 6997458,
+            "KoordYkIta": 3414219,
+            "KoordPkPohj": 6996993,
+            "KoordPkIta": 2565872,
+            "KoordLat": "630410",
+            "KoordLong": "251810",
+            "KoordTarkkuus": 10,
+            "Karttalehti": "233308D",
+            "Omistaja_Id": 2,
+            "Tila_Id": 1,
+            "Laitteisto_Id": 9,
+            "H_Vesal_Id": 955,
+            "VesalNimi": "Kivijärven a (bif.)",
+            "H_PaaVesal_Id": 14,
+            "PaaVesalNimi": "Kymijoki",
+            "KoordErTmPohj": 6994526,
+            "KoordErTmIta": 414082,
+            "Jarvi_Id": 15287,
+            "JarviNro": "14.443.1.001",
+            "JarviNimi": "Kivijärvi"
+          }
+        ]
+      },
+      "datum": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#VedenkTasoTieto",
+        "value": [
+          {
+            "Paikka_Id": 1927,
+            "Korkeustaso_Id": 5,
+            "TasoKoordinaatisto": "N2000",
+            "Tasokorjaus": 62
+          },
+          {
+            "Paikka_Id": 1927,
+            "Korkeustaso_Id": 1,
+            "TasoKoordinaatisto": "N60",
+            "Tasokorjaus": 29
+          },
+          {
+            "Paikka_Id": 1927,
+            "Korkeustaso_Id": 3,
+            "TasoKoordinaatisto": "NN",
+            "Tasokorjaus": 0
+          }
+        ]
+      },
+      "newest": "2026-12-17",
+      "coverage": 365,
+      "flags": {
+        "108": 1,
+        "None": 399
+      },
+      "duplicate_days": 0,
+      "future_rows": 0,
+      "sample": {
+        "Paikka_Id": 1927,
+        "Aika": "2026-12-17T00:00:00",
+        "Arvo": 13092,
+        "ArvoMin": null,
+        "ArvoMax": null,
+        "Lippu_id": 108
+      },
+      "pagination": null,
+      "status": "coverage_pass_metadata_review_required"
+    },
+    "1931": {
+      "place": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Paikka",
+        "value": [
+          {
+            "Paikka_Id": 1931,
+            "Suure_Id": 1,
+            "H_Kunta_Id": 931,
+            "KuntaNimi": "Viitasaari",
+            "Nro": "1401100",
+            "Nimi": "Keitele, Viitasaari",
+            "KoordYkPohj": 6997312,
+            "KoordYkIta": 3442869,
+            "KoordPkPohj": 6997312,
+            "KoordPkIta": 3442869,
+            "KoordLat": "630426",
+            "KoordLong": "255210",
+            "KoordTarkkuus": 10,
+            "Karttalehti": "331108B",
+            "Omistaja_Id": 16,
+            "Tila_Id": 1,
+            "Laitteisto_Id": 42,
+            "H_Vesal_Id": 934,
+            "VesalNimi": "Keski-Keiteleen la (bif.)",
+            "H_PaaVesal_Id": 14,
+            "PaaVesalNimi": "Kymijoki",
+            "KoordErTmPohj": 6994380,
+            "KoordErTmIta": 442721,
+            "Jarvi_Id": 15148,
+            "JarviNro": "14.431.1.001",
+            "JarviNimi": "Ylä-Keitele (N60 99.50)"
+          }
+        ]
+      },
+      "datum": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#VedenkTasoTieto",
+        "value": [
+          {
+            "Paikka_Id": 1931,
+            "Korkeustaso_Id": 5,
+            "TasoKoordinaatisto": "N2000",
+            "Tasokorjaus": 9857
+          },
+          {
+            "Paikka_Id": 1931,
+            "Korkeustaso_Id": 1,
+            "TasoKoordinaatisto": "N60",
+            "Tasokorjaus": 9826
+          },
+          {
+            "Paikka_Id": 1931,
+            "Korkeustaso_Id": 3,
+            "TasoKoordinaatisto": "NN",
+            "Tasokorjaus": 9799
+          }
+        ]
+      },
+      "newest": "2026-12-17",
+      "coverage": 365,
+      "flags": {
+        "108": 1,
+        "None": 399
+      },
+      "duplicate_days": 0,
+      "future_rows": 0,
+      "sample": {
+        "Paikka_Id": 1931,
+        "Aika": "2026-12-17T00:00:00",
+        "Arvo": 168,
+        "ArvoMin": null,
+        "ArvoMax": null,
+        "Lippu_id": 108
+      },
+      "pagination": null,
+      "status": "coverage_pass_metadata_review_required"
+    },
+    "1941": {
+      "place": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Paikka",
+        "value": [
+          {
+            "Paikka_Id": 1941,
+            "Suure_Id": 1,
+            "H_Kunta_Id": 729,
+            "KuntaNimi": "Saarijärvi",
+            "Nro": "1401800",
+            "Nimi": "Saarijärvi",
+            "KoordYkPohj": 6956707,
+            "KoordYkIta": 3411709,
+            "KoordPkPohj": 6956171,
+            "KoordPkIta": 2565263,
+            "KoordLat": "624213",
+            "KoordLong": "251630",
+            "KoordTarkkuus": 0,
+            "Karttalehti": "224407D",
+            "Omistaja_Id": 2,
+            "Tila_Id": 1,
+            "Laitteisto_Id": 9,
+            "H_Vesal_Id": 6227,
+            "VesalNimi": "Saarijärven - Lumperoisten a",
+            "H_PaaVesal_Id": 14,
+            "PaaVesalNimi": "Kymijoki",
+            "KoordErTmPohj": 6953791,
+            "KoordErTmIta": 411574,
+            "Jarvi_Id": 16035,
+            "JarviNro": "14.614.1.002",
+            "JarviNimi": "Saarijärvi"
+          }
+        ]
+      },
+      "datum": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#VedenkTasoTieto",
+        "value": [
+          {
+            "Paikka_Id": 1941,
+            "Korkeustaso_Id": 5,
+            "TasoKoordinaatisto": "N2000",
+            "Tasokorjaus": 58
+          },
+          {
+            "Paikka_Id": 1941,
+            "Korkeustaso_Id": 1,
+            "TasoKoordinaatisto": "N60",
+            "Tasokorjaus": 27
+          },
+          {
+            "Paikka_Id": 1941,
+            "Korkeustaso_Id": 3,
+            "TasoKoordinaatisto": "NN",
+            "Tasokorjaus": 0
+          }
+        ]
+      },
+      "newest": "2026-12-17",
+      "coverage": 365,
+      "flags": {
+        "108": 1,
+        "None": 399
+      },
+      "duplicate_days": 0,
+      "future_rows": 0,
+      "sample": {
+        "Paikka_Id": 1941,
+        "Aika": "2026-12-17T00:00:00",
+        "Arvo": 11772,
+        "ArvoMin": null,
+        "ArvoMax": null,
+        "Lippu_id": 108
+      },
+      "pagination": null,
+      "status": "coverage_pass_metadata_review_required"
+    },
+    "1961": {
+      "place": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Paikka",
+        "value": [
+          {
+            "Paikka_Id": 1961,
+            "Suure_Id": 1,
+            "H_Kunta_Id": 595,
+            "KuntaNimi": "Pielavesi",
+            "Nro": "1402710",
+            "Nimi": "Pielavesi, Säviä",
+            "KoordYkPohj": 7010775,
+            "KoordYkIta": 3483543,
+            "KoordPkPohj": 7010775,
+            "KoordPkIta": 3483543,
+            "KoordLat": "631156",
+            "KoordLong": "264022",
+            "KoordTarkkuus": 10,
+            "Karttalehti": "331407A",
+            "Omistaja_Id": 16,
+            "Tila_Id": 1,
+            "Laitteisto_Id": 20,
+            "H_Vesal_Id": 1136,
+            "VesalNimi": "Pielaveden la",
+            "H_PaaVesal_Id": 14,
+            "PaaVesalNimi": "Kymijoki",
+            "KoordErTmPohj": 7007838,
+            "KoordErTmIta": 483378,
+            "Jarvi_Id": 16960,
+            "JarviNro": "14.731.1.001",
+            "JarviNimi": "Nilakka"
+          }
+        ]
+      },
+      "datum": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#VedenkTasoTieto",
+        "value": [
+          {
+            "Paikka_Id": 1961,
+            "Korkeustaso_Id": 5,
+            "TasoKoordinaatisto": "N2000",
+            "Tasokorjaus": 10008
+          },
+          {
+            "Paikka_Id": 1961,
+            "Korkeustaso_Id": 1,
+            "TasoKoordinaatisto": "N60",
+            "Tasokorjaus": 9977
+          }
+        ]
+      },
+      "newest": "2026-12-17",
+      "coverage": 365,
+      "flags": {
+        "108": 5,
+        "None": 395
+      },
+      "duplicate_days": 0,
+      "future_rows": 0,
+      "sample": {
+        "Paikka_Id": 1961,
+        "Aika": "2026-12-17T00:00:00",
+        "Arvo": 274,
+        "ArvoMin": null,
+        "ArvoMax": null,
+        "Lippu_id": 108
+      },
+      "pagination": null,
+      "status": "coverage_pass_metadata_review_required"
+    },
+    "1966": {
+      "place": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Paikka",
+        "value": [
+          {
+            "Paikka_Id": 1966,
+            "Suure_Id": 1,
+            "H_Kunta_Id": 778,
+            "KuntaNimi": "Suonenjoki",
+            "Nro": "1403300",
+            "Nimi": "Iisvesi",
+            "KoordYkPohj": 6951358,
+            "KoordYkIta": 3502442,
+            "KoordPkPohj": 6951358,
+            "KoordPkIta": 3502442,
+            "KoordLat": "623958",
+            "KoordLong": "270251",
+            "KoordTarkkuus": 10,
+            "Karttalehti": "324201A",
+            "Omistaja_Id": 16,
+            "Tila_Id": 1,
+            "Laitteisto_Id": 25,
+            "H_Vesal_Id": 6231,
+            "VesalNimi": "Iisveden - Virmasveden a (bif.)",
+            "H_PaaVesal_Id": 14,
+            "PaaVesalNimi": "Kymijoki",
+            "KoordErTmPohj": 6948445,
+            "KoordErTmIta": 502270,
+            "Jarvi_Id": 16807,
+            "JarviNro": "14.722.1.001",
+            "JarviNimi": "Iisvesi"
+          }
+        ]
+      },
+      "datum": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#VedenkTasoTieto",
+        "value": [
+          {
+            "Paikka_Id": 1966,
+            "Korkeustaso_Id": 5,
+            "TasoKoordinaatisto": "N2000",
+            "Tasokorjaus": 9740
+          },
+          {
+            "Paikka_Id": 1966,
+            "Korkeustaso_Id": 1,
+            "TasoKoordinaatisto": "N60",
+            "Tasokorjaus": 9710
+          },
+          {
+            "Paikka_Id": 1966,
+            "Korkeustaso_Id": 3,
+            "TasoKoordinaatisto": "NN",
+            "Tasokorjaus": 9688
+          }
+        ]
+      },
+      "newest": "2026-12-18",
+      "coverage": 365,
+      "flags": {
+        "108": 1,
+        "None": 399
+      },
+      "duplicate_days": 0,
+      "future_rows": 0,
+      "sample": {
+        "Paikka_Id": 1966,
+        "Aika": "2026-12-18T00:00:00",
+        "Arvo": 98,
+        "ArvoMin": null,
+        "ArvoMax": null,
+        "Lippu_id": 108
+      },
+      "pagination": null,
+      "status": "coverage_pass_metadata_review_required"
+    },
+    "1998": {
+      "place": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Paikka",
+        "value": [
+          {
+            "Paikka_Id": 1998,
+            "Suure_Id": 1,
+            "H_Kunta_Id": 179,
+            "KuntaNimi": "Jyväskylä",
+            "Nro": "1404610",
+            "Nimi": "Päijänne, pohj.",
+            "KoordYkPohj": 6901922,
+            "KoordYkIta": 3440340,
+            "KoordPkPohj": 6901922,
+            "KoordPkIta": 3440340,
+            "KoordLat": "621304",
+            "KoordLong": "255111",
+            "KoordTarkkuus": 10,
+            "Karttalehti": "321208A",
+            "Omistaja_Id": 16,
+            "Tila_Id": 1,
+            "Laitteisto_Id": 45,
+            "H_Vesal_Id": 6210,
+            "VesalNimi": "Ristiselän - Murtoselän a",
+            "H_PaaVesal_Id": 14,
+            "PaaVesalNimi": "Kymijoki",
+            "KoordErTmPohj": 6899029,
+            "KoordErTmIta": 440194,
+            "Jarvi_Id": 13847,
+            "JarviNro": "14.231.1.001",
+            "JarviNimi": "Päijänne (pohj. N60+78.10)"
+          }
+        ]
+      },
+      "datum": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#VedenkTasoTieto",
+        "value": [
+          {
+            "Paikka_Id": 1998,
+            "Korkeustaso_Id": 5,
+            "TasoKoordinaatisto": "N2000",
+            "Tasokorjaus": 7677
+          },
+          {
+            "Paikka_Id": 1998,
+            "Korkeustaso_Id": 1,
+            "TasoKoordinaatisto": "N60",
+            "Tasokorjaus": 7646
+          },
+          {
+            "Paikka_Id": 1998,
+            "Korkeustaso_Id": 3,
+            "TasoKoordinaatisto": "NN",
+            "Tasokorjaus": 7622
+          }
+        ]
+      },
+      "newest": "2026-12-17",
+      "coverage": 365,
+      "flags": {
+        "108": 1,
+        "None": 399
+      },
+      "duplicate_days": 0,
+      "future_rows": 0,
+      "sample": {
+        "Paikka_Id": 1998,
+        "Aika": "2026-12-17T00:00:00",
+        "Arvo": 187,
+        "ArvoMin": null,
+        "ArvoMax": null,
+        "Lippu_id": null
+      },
+      "pagination": null,
+      "status": "coverage_pass_metadata_review_required"
+    },
+    "2055": {
+      "place": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Paikka",
+        "value": [
+          {
+            "Paikka_Id": 2055,
+            "Suure_Id": 1,
+            "H_Kunta_Id": 97,
+            "KuntaNimi": "Hirvensalmi",
+            "Nro": "1407810",
+            "Nimi": "Puulavesi, Liekune",
+            "KoordYkPohj": 6835694,
+            "KoordYkIta": 3487650,
+            "KoordPkPohj": 6835694,
+            "KoordPkIta": 3487650,
+            "KoordLat": "613741",
+            "KoordLong": "264601",
+            "KoordTarkkuus": 10,
+            "Karttalehti": "312407D",
+            "Omistaja_Id": 2,
+            "Tila_Id": 1,
+            "Laitteisto_Id": 9,
+            "H_Vesal_Id": 6244,
+            "VesalNimi": "Liekuneen - Ryökäsveden a",
+            "H_PaaVesal_Id": 14,
+            "PaaVesalNimi": "Kymijoki",
+            "KoordErTmPohj": 6832828,
+            "KoordErTmIta": 487485,
+            "Jarvi_Id": 17973,
+            "JarviNro": "14.922.1.001",
+            "JarviNimi": "Ryökäsvesi-Liekune"
+          }
+        ]
+      },
+      "datum": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#VedenkTasoTieto",
+        "value": [
+          {
+            "Paikka_Id": 2055,
+            "Korkeustaso_Id": 5,
+            "TasoKoordinaatisto": "N2000",
+            "Tasokorjaus": 41
+          },
+          {
+            "Paikka_Id": 2055,
+            "Korkeustaso_Id": 1,
+            "TasoKoordinaatisto": "N60",
+            "Tasokorjaus": 15
+          },
+          {
+            "Paikka_Id": 2055,
+            "Korkeustaso_Id": 3,
+            "TasoKoordinaatisto": "NN",
+            "Tasokorjaus": 0
+          }
+        ]
+      },
+      "status": "failed",
+      "error": "URLError(TimeoutError('timed out'))"
+    },
+    "2061": {
+      "place": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Paikka",
+        "value": [
+          {
+            "Paikka_Id": 2061,
+            "Suure_Id": 1,
+            "H_Kunta_Id": 507,
+            "KuntaNimi": "Mäntyharju",
+            "Nro": "1408100",
+            "Nimi": "Pyhävesi, Mäntyharju",
+            "KoordYkPohj": 6813754,
+            "KoordYkIta": 3484144,
+            "KoordPkPohj": 6813754,
+            "KoordPkIta": 3484144,
+            "KoordLat": "612552",
+            "KoordLong": "264210",
+            "KoordTarkkuus": 0,
+            "Karttalehti": "312311A",
+            "Omistaja_Id": 16,
+            "Tila_Id": 1,
+            "Laitteisto_Id": 25,
+            "H_Vesal_Id": 1262,
+            "VesalNimi": "Kallaveden a",
+            "H_PaaVesal_Id": 14,
+            "PaaVesalNimi": "Kymijoki",
+            "KoordErTmPohj": 6810897,
+            "KoordErTmIta": 483980,
+            "Jarvi_Id": 18792,
+            "JarviNro": "14.972.1.001",
+            "JarviNimi": "Kallavesi"
+          }
+        ]
+      },
+      "datum": {
+        "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#VedenkTasoTieto",
+        "value": [
+          {
+            "Paikka_Id": 2061,
+            "Korkeustaso_Id": 5,
+            "TasoKoordinaatisto": "N2000",
+            "Tasokorjaus": 8074
+          },
+          {
+            "Paikka_Id": 2061,
+            "Korkeustaso_Id": 1,
+            "TasoKoordinaatisto": "N60",
+            "Tasokorjaus": 8049
+          },
+          {
+            "Paikka_Id": 2061,
+            "Korkeustaso_Id": 3,
+            "TasoKoordinaatisto": "NN",
+            "Tasokorjaus": 8035
+          }
+        ]
+      },
+      "newest": "2026-12-18",
+      "coverage": 365,
+      "flags": {
+        "108": 2,
+        "115": 11,
+        "None": 387
+      },
+      "duplicate_days": 0,
+      "future_rows": 0,
+      "sample": {
+        "Paikka_Id": 2061,
+        "Aika": "2026-12-18T00:00:00",
+        "Arvo": 126,
+        "ArvoMin": null,
+        "ArvoMax": null,
+        "Lippu_id": 108
+      },
+      "pagination": null,
+      "status": "coverage_pass_metadata_review_required"
+    },
+    "2074": {
+      "status": "failed",
+      "error": "URLError(TimeoutError('timed out'))"
+    }
+  },
+  "metadata": {
+    "Suure": {
+      "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Suure",
+      "value": [
+        {
+          "Suure_Id": 1,
+          "Suurekoodi": "W",
+          "Nimi": "Vedenkorkeus",
+          "Kuvaus": "Vedenkorkeus",
+          "NimiEng": "Water level",
+          "KuvausEng": "Water level",
+          "Yksikko": "cm",
+          "taulunnimi": "Vedenkorkeus",
+          "DatataulunNimi": "Vedenkorkeus"
+        },
+        {
+          "Suure_Id": 2,
+          "Suurekoodi": "Q",
+          "Nimi": "Virtaama",
+          "Kuvaus": "Virtaama",
+          "NimiEng": "Discharge",
+          "KuvausEng": "Discharge",
+          "Yksikko": "m3/s",
+          "taulunnimi": "Virtaama",
+          "DatataulunNimi": "Virtaama"
+        },
+        {
+          "Suure_Id": 3,
+          "Suurekoodi": "R",
+          "Nimi": "Valunta /Pienet alueet",
+          "Kuvaus": "Valunta",
+          "NimiEng": "Runoff",
+          "KuvausEng": "Runoff",
+          "Yksikko": "l/s/km2",
+          "taulunnimi": "Valuma",
+          "DatataulunNimi": "Valuma"
+        },
+        {
+          "Suure_Id": 4,
+          "Suurekoodi": "E",
+          "Nimi": "Haihdunta",
+          "Kuvaus": "Astiahaihdunta",
+          "NimiEng": "Evaporation",
+          "KuvausEng": "Evaporation",
+          "Yksikko": "mm",
+          "taulunnimi": "Haihdunta",
+          "DatataulunNimi": "Haihdunta"
+        },
+        {
+          "Suure_Id": 5,
+          "Suurekoodi": "PA",
+          "Nimi": "Aluesadanta",
+          "Kuvaus": "Aluesadanta",
+          "NimiEng": "Areal Precipitation",
+          "KuvausEng": "Areal Precipitation",
+          "Yksikko": "mm",
+          "taulunnimi": "SadantaAlue",
+          "DatataulunNimi": "SadantaAlue"
+        },
+        {
+          "Suure_Id": 6,
+          "Suurekoodi": "P",
+          "Nimi": "Pistesadanta",
+          "Kuvaus": "Pistesadanta",
+          "NimiEng": "Point  Precipitation",
+          "KuvausEng": "Point Precipitation",
+          "Yksikko": "mm",
+          "taulunnimi": "SadantaPiste",
+          "DatataulunNimi": "SadantaPiste"
+        },
+        {
+          "Suure_Id": 7,
+          "Suurekoodi": "SA",
+          "Nimi": "Lumen aluevesiarvo",
+          "Kuvaus": "Lumen aluevesiarvo",
+          "NimiEng": "Areal Water Equivalent of Snow Cover",
+          "KuvausEng": "Areal Water Equivalent of Snow Cover",
+          "Yksikko": "mm",
+          "taulunnimi": "LumiAlue",
+          "DatataulunNimi": "LumiAlue"
+        },
+        {
+          "Suure_Id": 8,
+          "Suurekoodi": "S",
+          "Nimi": "Lumilinjamittaus",
+          "Kuvaus": "Lumilinjamittaus",
+          "NimiEng": "Snow course measurement",
+          "KuvausEng": "Snow course measurement",
+          "Yksikko": "mm",
+          "taulunnimi": "LumiPiste",
+          "DatataulunNimi": "LumiPiste"
+        },
+        {
+          "Suure_Id": 9,
+          "Suurekoodi": "I",
+          "Nimi": "Jäänpaksuus",
+          "Kuvaus": "Jäänpaksuus",
+          "NimiEng": "Ice thickness",
+          "KuvausEng": "Ice thickness",
+          "Yksikko": "cm",
+          "taulunnimi": "Jaanpaksuus",
+          "DatataulunNimi": "Jaanpaksuus"
+        },
+        {
+          "Suure_Id": 10,
+          "Suurekoodi": "IB",
+          "Nimi": "Jäätyminen / Jäänlähtö",
+          "Kuvaus": "Jäätyminen / Jäänlähtö",
+          "NimiEng": "Ice freeze up / Break up",
+          "KuvausEng": "Ice freeze up / Break up",
+          "Yksikko": "päivämäärä",
+          "taulunnimi": "VW_JaatJaanlahto",
+          "DatataulunNimi": "JaatJaanlahto"
+        },
+        {
+          "Suure_Id": 11,
+          "Suurekoodi": "T",
+          "Nimi": "Pintaveden lämpötila",
+          "Kuvaus": "Pintaveden lämpötila",
+          "NimiEng": "Surface Water Temperature",
+          "KuvausEng": "Surface Water Temperature",
+          "Yksikko": "°C",
+          "taulunnimi": "Lampopintavesi",
+          "DatataulunNimi": "Lampopintavesi"
+        },
+        {
+          "Suure_Id": 12,
+          "Suurekoodi": "TS",
+          "Nimi": "Lämpötilaluotaus",
+          "Kuvaus": "Lämpötilaluotaus",
+          "NimiEng": "Water temperature profile",
+          "KuvausEng": "Water temperature profile",
+          "Yksikko": "°C",
+          "taulunnimi": "LampoLuotaus",
+          "DatataulunNimi": "LampoLuotaus"
+        }
+      ]
+    },
+    "Lippu": {
+      "odata.metadata": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/odata/$metadata#Lippu",
+      "value": [
+        {
+          "Lippu_id": 1,
+          "LippuKoodi": "*",
+          "Kuvaus": "Interpoloitu",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 2,
+          "LippuKoodi": "\"",
+          "Kuvaus": "Muu vertailu",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 3,
+          "LippuKoodi": "=",
+          "Kuvaus": "Redukoitu",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 4,
+          "LippuKoodi": "!",
+          "Kuvaus": "Mahdollisesti virheellinen arvo",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 5,
+          "LippuKoodi": "00",
+          "Kuvaus": "Ei huomauttamista",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 6,
+          "LippuKoodi": "02",
+          "Kuvaus": "Kaksi havaintoa/päivä",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 7,
+          "LippuKoodi": "11",
+          "Kuvaus": "Pannussa jäätä tai lunta",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 8,
+          "LippuKoodi": "12",
+          "Kuvaus": "Ollut sadetta mutta hyväksytty",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 9,
+          "LippuKoodi": "13",
+          "Kuvaus": "Epäilyttävä tuulen vuoksi",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 10,
+          "LippuKoodi": "15",
+          "Kuvaus": "Epäillään eläinten juoneen",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 11,
+          "LippuKoodi": "16",
+          "Kuvaus": "Epäilyttävä muista syistä",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 12,
+          "LippuKoodi": "17",
+          "Kuvaus": "Astia likainen",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 13,
+          "LippuKoodi": "21",
+          "Kuvaus": "Lyhyt havaintokatko",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 14,
+          "LippuKoodi": "22",
+          "Kuvaus": "Poikkeava havaintoaika",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 15,
+          "LippuKoodi": "23",
+          "Kuvaus": "Sadehavaintoa korjattu",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 16,
+          "LippuKoodi": "41",
+          "Kuvaus": "Vesi jäässä",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 18,
+          "LippuKoodi": "43",
+          "Kuvaus": "Tuuli häiritsi",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 19,
+          "LippuKoodi": "46",
+          "Kuvaus": "Muu syy (esim. hav. jäi väliin)",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 20,
+          "LippuKoodi": "71",
+          "Kuvaus": "Jäässä,myös arvio",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 21,
+          "LippuKoodi": "72",
+          "Kuvaus": "Sade",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 22,
+          "LippuKoodi": "73",
+          "Kuvaus": "Tuuli (läikkynyt)",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 23,
+          "LippuKoodi": "75",
+          "Kuvaus": "Eläimiä juomassa",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 24,
+          "LippuKoodi": "76",
+          "Kuvaus": "Muu syy,havainto puuttuu",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 25,
+          "LippuKoodi": "77",
+          "Kuvaus": "Likainen",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 26,
+          "LippuKoodi": "78",
+          "Kuvaus": "Tulvinut yli",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 27,
+          "LippuKoodi": "b5",
+          "Kuvaus": "Jään katoaminen ulkopuolisilta selkävesiltä",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 28,
+          "LippuKoodi": "b4",
+          "Kuvaus": "Jään katoaminen koko näköpiiristä",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 29,
+          "LippuKoodi": "x5",
+          "Kuvaus": "Koko näköpiiri jäässä",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 30,
+          "LippuKoodi": "x7",
+          "Kuvaus": "Koko näköpiiri pysyvästi jäässä",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 31,
+          "LippuKoodi": "P05",
+          "Kuvaus": "5% prosenttipiste",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 32,
+          "LippuKoodi": "P25",
+          "Kuvaus": "25% prosenttipiste",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 33,
+          "LippuKoodi": "PKA",
+          "Kuvaus": "Keskiarvo",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 34,
+          "LippuKoodi": "P50",
+          "Kuvaus": "50% prosenttipiste",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 35,
+          "LippuKoodi": "P75",
+          "Kuvaus": "75% prosenttipiste",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 36,
+          "LippuKoodi": "P95",
+          "Kuvaus": "95% prosenttipiste",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 37,
+          "LippuKoodi": "Lumen syvyys",
+          "Kuvaus": "Lumen syvyys kairausreiän päältä (cm) ",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 38,
+          "LippuKoodi": "Veden pinta",
+          "Kuvaus": "Veden korkeus jään alareunasta veden pintaan (cm)",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 39,
+          "LippuKoodi": "Kohvasauva",
+          "Kuvaus": "Sauvasta luetun lumen tai lumettoman jään korkeuden ja sauvan vierestä mitatun lumen syvyyden erotus (cm) ",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 40,
+          "LippuKoodi": "Kohva+Vesikerros",
+          "Kuvaus": "Kairausreiästä mitatun kohvan paksuus (cm) + Jään välissä olevien mahdollisten vesikerrosten paksuus (cm)",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 41,
+          "LippuKoodi": "Jäänpaksuus",
+          "Kuvaus": "Jään kokonaispaksuus alareunasta yläreunaan (cm)",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 42,
+          "LippuKoodi": "Pinta",
+          "Kuvaus": "Pinta syvyys (20 cm pinnan alta)",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 43,
+          "LippuKoodi": "Heikko jää",
+          "Kuvaus": "Jäätä on näköpiirissä, mutta se on liian heikkoa mitattavaksi",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 96,
+          "LippuKoodi": "Mittaus",
+          "Kuvaus": "Lumilinjamittauksen tulos",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 98,
+          "LippuKoodi": "03",
+          "Kuvaus": "Sadannan kuukausiarvo (28-31 pv)",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 99,
+          "LippuKoodi": "01",
+          "Kuvaus": "Havainto kerran päivässä",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 100,
+          "LippuKoodi": "42",
+          "Kuvaus": "Sade sotki",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 101,
+          "LippuKoodi": "§",
+          "Kuvaus": "Vesistömallijärjestelmästä",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 102,
+          "LippuKoodi": "Simuloitu minimi",
+          "Kuvaus": "Vesistömallilla laskettu minimiarvo",
+          "KuvausEng": "Simulated minimum"
+        },
+        {
+          "Lippu_id": 103,
+          "LippuKoodi": "Simuloitu maksimi",
+          "Kuvaus": "Vesistömallilla laskettu maksimiarvo",
+          "KuvausEng": "Simulated maximum"
+        },
+        {
+          "Lippu_id": 104,
+          "LippuKoodi": "Simuloitu 5%",
+          "Kuvaus": "Vesistömallilla laskettu 5 %",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 105,
+          "LippuKoodi": "Simuloitu 25%",
+          "Kuvaus": " Vesistömallilla laskettu 25 %",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 106,
+          "LippuKoodi": "Simuloitu 75%",
+          "Kuvaus": " Vesistömallilla laskettu 75%",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 107,
+          "LippuKoodi": "Simuloitu 95%",
+          "Kuvaus": " Vesistömallilla laskettu 95%",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 108,
+          "LippuKoodi": "?",
+          "Kuvaus": "Hetkellisiä arvoja puuttuu",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 109,
+          "LippuKoodi": "£",
+          "Kuvaus": "Limnipaperista luettu arvo",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 110,
+          "LippuKoodi": "Lumimallilaskenta",
+          "Kuvaus": "Lumimallilla laskettu arvo",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 111,
+          "LippuKoodi": "%",
+          "Kuvaus": "Arvioitu",
+          "KuvausEng": "NULL"
+        },
+        {
+          "Lippu_id": 112,
+          "LippuKoodi": "Kohva",
+          "Kuvaus": "Kairausreiästä mitatun kohvan paksuus (cm)",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 113,
+          "LippuKoodi": "Teräsjää",
+          "Kuvaus": "Kairausreiästä mitatun teräsjään paksuus (cm)",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 114,
+          "LippuKoodi": "Vesikerros",
+          "Kuvaus": "Jään välissä olevien mahdollisten vesikerrosten paksuus (cm)",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 115,
+          "LippuKoodi": "2",
+          "Kuvaus": "havainto kakkoslaitteesta",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 116,
+          "LippuKoodi": "3",
+          "Kuvaus": "havainto kolmoslaitteesta",
+          "KuvausEng": null
+        },
+        {
+          "Lippu_id": 117,
+          "LippuKoodi": "Lumimallilaskenta 2022",
+          "Kuvaus": "Syksyllä 2022 käyttöönotetulla lumilinjamallilla laskettu arvo",
+          "KuvausEng": "Calculated by Snow Course- model (Autumn 2022 version)"
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "run_id": 50264250729,
+    "job_id": 155030212520,
+    "source": "SYKE Hydrologiarajapinta 1.2",
+    "status": "partial; two timeouts"
+  }
+}
