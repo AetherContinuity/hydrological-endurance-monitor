@@ -86,36 +86,36 @@ FMI place=Kuopio 10 vuotta (1940-2026)
   2023: +730 riviä (tday=365)
   2024: +732 riviä (tday=366)
   2025: +730 riviä (tday=365)
-  2026: +710 riviä (tday=355)
-FMI Kuopio: 48294 riviä
-OK fmi.json (48294 riviä · Kuopio)
+  2026: +712 riviä (tday=356)
+FMI Kuopio: 48296 riviä
+OK fmi.json (48296 riviä · Kuopio)
 DONE
 wqfi: None m, huippu None
 wlsanafi.html: None m (None)
-wksanafi.html: 230.83 m (21.12.2026)
-wsanafi.html: 232.14 m (25.5.2027)
+wksanafi.html: 230.83 m (22.12.2026)
+wsanafi.html: 232.12 m (24.5.2027)
 
 SYKE havaintosarja (Paikka_Id 2532):
   Muonio VedenkTasoTieto: N60-nollakohta 230.05 m (Tasokorjaus=23005 cm)
-  observed_m=230.92 (2026-12-22, nollakohta=230.05) sd_kevat=None sd_nyt=0.111
+  observed_m=230.92 (2026-12-22, nollakohta=230.05) sd_kevat=None sd_nyt=0.122
 
 OK muonio.json
 wqfi: None m, huippu None
-wlsanafi.html: huippu 97.94 m (5.1.2027)
-  05.01.: 97.94 m (p25=97.93 p75=97.96)
-  22.01.: 97.97 m (p25=97.94 p75=98.0)
-  22.02.: 97.92 m (p25=97.88 p75=97.96)
-  22.03.: 97.86 m (p25=97.8 p75=97.94)
-wksanafi.html: huippu 97.99 m (21.1.2027)
-  05.01.: 97.94 m (p25=97.93 p75=97.96)
-  22.01.: 97.97 m (p25=97.94 p75=98.0)
-  22.02.: 97.92 m (p25=97.88 p75=97.96)
-  22.03.: 97.86 m (p25=97.8 p75=97.94)
-w3sanafi.html: huippu 98.09 m (11.5.2027)
-  05.01.: 97.94 m (p25=97.93 p75=97.96)
-  22.01.: 97.97 m (p25=97.94 p75=98.0)
-  22.02.: 97.92 m (p25=97.88 p75=97.96)
-  22.03.: 97.86 m (p25=97.8 p75=97.94)
+wlsanafi.html: huippu 97.95 m (6.1.2027)
+  06.01.: 97.95 m (p25=97.94 p75=97.98)
+  23.01.: 97.98 m (p25=97.96 p75=98.01)
+  23.02.: 97.93 m (p25=97.9 p75=97.99)
+  23.03.: 97.87 m (p25=97.82 p75=97.93)
+wksanafi.html: huippu 98.0 m (24.1.2027)
+  06.01.: 97.95 m (p25=97.94 p75=97.98)
+  23.01.: 97.98 m (p25=97.96 p75=98.01)
+  23.02.: 97.93 m (p25=97.9 p75=97.99)
+  23.03.: 97.87 m (p25=97.82 p75=97.93)
+w3sanafi.html: huippu 98.09 m (8.5.2027)
+  06.01.: 97.95 m (p25=97.94 p75=97.98)
+  23.01.: 97.98 m (p25=97.96 p75=98.01)
+  23.02.: 97.93 m (p25=97.9 p75=97.99)
+  23.03.: 97.87 m (p25=97.82 p75=97.93)
 
 GraafiSivu-testaus:
   period=100x365: 2184b, wl:0, vuosia:0
@@ -124,7 +124,7 @@ GraafiSivu-testaus:
 
 SYKE havaintosarja (Paikka_Id 1966, Suure_Id 1):
   VedenkTasoTieto: NN-nollakohta 96.88 m (Tasokorjaus=9688 cm, Paikka_Id=1966)
-  observed_m=97.87 (2026-12-22, provisional={'field': 'Lippu_id', 'value': 108, 'description': 'Hetkellisiä arvoja puuttuu'}) spring_peak_m=97.59 sd_kevat=0.467 doy_avg_m=97.67 sd_nyt=0 flow_m3s=47.1 flow_doy_median=34.0 rf_flow=0
+  observed_m=97.88 (2026-12-23, provisional={'field': 'Lippu_id', 'value': 108, 'description': 'Hetkellisiä arvoja puuttuu'}) spring_peak_m=97.59 sd_kevat=0.467 doy_avg_m=97.67 sd_nyt=0 flow_m3s=47.6 flow_doy_median=34.0 rf_flow=0
 
 OK iisvesi.json
 Lasketaan 2026-11 .. 2026-11
